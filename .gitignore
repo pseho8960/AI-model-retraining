@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+models/
+checkpoints/
+*.npz
+*.parquet
+*.zip
+*.ubj
